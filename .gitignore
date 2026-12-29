@@ -1,0 +1,10 @@
+*.zip
+HANDOFF.md
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+*.json
+!seed42.json
+!benchmark.json
