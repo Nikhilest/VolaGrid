@@ -1,4 +1,6 @@
-# VolaGrid V1
+# Arbitrage-Constrained Options Surface Repair
+
+*Repository identifier: VolaGrid · Version 1*
 
 An offline experiment in repairing synthetic European call prices. The inputs are noisy bid/ask pairs with missing strikes. The outputs are a linear interpolation baseline, a jointly constrained grid, and an audit of both against known clean prices. All prices are per unit of the underlying in arbitrary currency units.
 
